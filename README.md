@@ -95,3 +95,10 @@ Returns
     "match_score": 0.8237
 }
 ```
+## Streamlit UI
+
+### Input
+<img width="1032" height="732" alt="image" src="https://github.com/user-attachments/assets/54fb3ae7-0dc2-421c-8cae-8bd98571b23e" />
+
+### Result
+<img width="962" height="741" alt="image" src="https://github.com/user-attachments/assets/75aec374-aaa4-48d5-b6f0-5b2c7941197b" />
